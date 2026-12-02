@@ -1,0 +1,681 @@
+{
+  "method": "14 fixed rosters, unique shared-pool opponents, forced lords, each version auto-forms independently; average all 7 theme environments × 3 regular contest pairs. Uniform independent tactics and 7 uniform public events, enumerate round win/loss paths and comeback bonuses. This is not actual AI/player win rate or global balance.",
+  "rows": [
+    {
+      "name": "曹魏近卫",
+      "roster": [
+        "曹操",
+        "典韦",
+        "许褚",
+        "荀彧",
+        "郭嘉",
+        "张辽",
+        "满宠",
+        "曹丕"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 26.73,
+      "after": 36.21,
+      "change": 9.49,
+      "service": 5,
+      "minScenarioChange": 8.17,
+      "maxScenarioChange": 12.35
+    },
+    {
+      "name": "曹魏良将",
+      "roster": [
+        "曹操",
+        "于禁",
+        "乐进",
+        "徐晃",
+        "张郃",
+        "张辽",
+        "荀彧",
+        "曹丕"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 13.99,
+      "after": 20.75,
+      "change": 6.76,
+      "service": 5,
+      "minScenarioChange": 3.73,
+      "maxScenarioChange": 9.62
+    },
+    {
+      "name": "宋初协作",
+      "roster": [
+        "赵匡胤",
+        "赵普",
+        "石守信",
+        "刘娥",
+        "韩琦",
+        "王坚",
+        "余玠",
+        "韩世忠"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 15.12,
+      "after": 20.48,
+      "change": 5.36,
+      "service": 4,
+      "minScenarioChange": 4.05,
+      "maxScenarioChange": 8.26
+    },
+    {
+      "name": "澶渊协作",
+      "roster": [
+        "宋真宗",
+        "寇准",
+        "刘娥",
+        "石守信",
+        "韩琦",
+        "王坚",
+        "余玠",
+        "韩世忠"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 8,
+      "after": 14.67,
+      "change": 6.67,
+      "service": 6,
+      "minScenarioChange": 5.06,
+      "maxScenarioChange": 8.38
+    },
+    {
+      "name": "肃宗中兴",
+      "roster": [
+        "唐肃宗",
+        "郭子仪",
+        "李光弼",
+        "魏征",
+        "房玄龄",
+        "长孙皇后",
+        "李弘",
+        "薛仁贵"
+      ],
+      "reference": [
+        "李世民",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "曹操",
+        "阴丽华"
+      ],
+      "referenceLord": "李世民",
+      "before": 20.42,
+      "after": 32.01,
+      "change": 11.59,
+      "service": 6,
+      "minScenarioChange": 8.17,
+      "maxScenarioChange": 15.75
+    },
+    {
+      "name": "文帝持重",
+      "roster": [
+        "汉文帝",
+        "窦太后",
+        "周亚夫",
+        "萧何",
+        "张良",
+        "刘启",
+        "蒙恬",
+        "于禁"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操"
+      ],
+      "referenceLord": "李世民",
+      "before": 26.17,
+      "after": 33.85,
+      "change": 7.68,
+      "service": 4,
+      "minScenarioChange": 6.8,
+      "maxScenarioChange": 8.5
+    },
+    {
+      "name": "宣帝霍光",
+      "roster": [
+        "汉宣帝",
+        "霍光",
+        "窦太后",
+        "周亚夫",
+        "张良",
+        "刘启",
+        "蒙恬",
+        "于禁"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操"
+      ],
+      "referenceLord": "李世民",
+      "before": 15.78,
+      "after": 17.15,
+      "change": 1.37,
+      "service": 2,
+      "minScenarioChange": 0.35,
+      "maxScenarioChange": 2.3
+    },
+    {
+      "name": "秦国君臣",
+      "roster": [
+        "秦始皇",
+        "李斯",
+        "王翦",
+        "蒙恬",
+        "商鞅",
+        "宣太后",
+        "扶苏",
+        "司马错"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 32.76,
+      "after": 42.33,
+      "change": 9.57,
+      "service": 5,
+      "minScenarioChange": 8.48,
+      "maxScenarioChange": 10.68
+    },
+    {
+      "name": "蜀汉协作",
+      "roster": [
+        "刘备",
+        "诸葛亮",
+        "庞统",
+        "法正",
+        "关羽",
+        "张飞",
+        "赵云",
+        "刘禅"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 23.86,
+      "after": 31.4,
+      "change": 7.55,
+      "service": 6,
+      "minScenarioChange": 6.44,
+      "maxScenarioChange": 9.34
+    },
+    {
+      "name": "东汉开国",
+      "roster": [
+        "刘秀",
+        "邓禹",
+        "马援",
+        "耿弇",
+        "阴丽华",
+        "张良",
+        "霍光",
+        "刘启"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操"
+      ],
+      "referenceLord": "李世民",
+      "before": 56.25,
+      "after": 56.92,
+      "change": 0.67,
+      "service": 3,
+      "minScenarioChange": 0.12,
+      "maxScenarioChange": 3.35
+    },
+    {
+      "name": "洪武开国",
+      "roster": [
+        "朱元璋",
+        "徐达",
+        "常遇春",
+        "刘伯温",
+        "马皇后",
+        "朱标",
+        "韩琦",
+        "余玠"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操"
+      ],
+      "referenceLord": "李世民",
+      "before": 54.2,
+      "after": 64.81,
+      "change": 10.61,
+      "service": 5,
+      "minScenarioChange": 9.46,
+      "maxScenarioChange": 11.92
+    },
+    {
+      "name": "永乐远航",
+      "roster": [
+        "朱棣",
+        "姚广孝",
+        "郑和",
+        "朱高炽",
+        "徐达",
+        "于谦",
+        "戚继光",
+        "马皇后"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 35.8,
+      "after": 49.19,
+      "change": 13.39,
+      "service": 5,
+      "minScenarioChange": 12.73,
+      "maxScenarioChange": 13.9
+    },
+    {
+      "name": "跨代陈庆之",
+      "roster": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "陈庆之",
+        "乐进",
+        "王坚"
+      ],
+      "reference": [
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操",
+        "阴丽华",
+        "扶苏",
+        "商鞅",
+        "郭嘉"
+      ],
+      "referenceLord": "曹操",
+      "before": 53.73,
+      "after": 54.8,
+      "change": 1.07,
+      "service": 1,
+      "minScenarioChange": -2.63,
+      "maxScenarioChange": 3
+    },
+    {
+      "name": "强势贞观",
+      "roster": [
+        "李世民",
+        "长孙皇后",
+        "房玄龄",
+        "魏征",
+        "李靖",
+        "李勣",
+        "苏定方",
+        "李弘"
+      ],
+      "reference": [
+        "朱标",
+        "管仲",
+        "张良",
+        "霍去病",
+        "郭子仪",
+        "曹操",
+        "阴丽华",
+        "扶苏"
+      ],
+      "referenceLord": "曹操",
+      "before": 52.59,
+      "after": 61.5,
+      "change": 8.91,
+      "service": 3,
+      "minScenarioChange": 7.21,
+      "maxScenarioChange": 9.72
+    }
+  ],
+  "changes": [
+    {
+      "name": "典韦",
+      "before": [
+        40,
+        93,
+        65,
+        96
+      ],
+      "after": [
+        40,
+        94,
+        68,
+        98
+      ],
+      "oldRoleScore": 90.35,
+      "newRoleScore": 91.6,
+      "skill": "军7→军9",
+      "secondary": [
+        "-"
+      ]
+    },
+    {
+      "name": "许褚",
+      "before": [
+        45,
+        93,
+        68,
+        95
+      ],
+      "after": [
+        45,
+        94,
+        72,
+        98
+      ],
+      "oldRoleScore": 90.6,
+      "newRoleScore": 92,
+      "skill": "军7→军9",
+      "secondary": [
+        "-"
+      ]
+    },
+    {
+      "name": "于禁",
+      "before": [
+        70,
+        92,
+        85,
+        78
+      ],
+      "after": [
+        73,
+        94,
+        88,
+        82
+      ],
+      "oldRoleScore": 90.6,
+      "newRoleScore": 92.8,
+      "skill": "军6→军7",
+      "secondary": [
+        "守城",
+        "主帅"
+      ]
+    },
+    {
+      "name": "乐进",
+      "before": [
+        60,
+        94,
+        80,
+        91
+      ],
+      "after": [
+        60,
+        95,
+        82,
+        93
+      ],
+      "oldRoleScore": 92.45,
+      "newRoleScore": 93.6,
+      "skill": "军6→军7",
+      "secondary": [
+        "守城"
+      ]
+    },
+    {
+      "name": "陈庆之",
+      "before": [
+        75,
+        96,
+        92,
+        91
+      ],
+      "after": [
+        75,
+        97,
+        94,
+        93
+      ],
+      "oldRoleScore": 93.7,
+      "newRoleScore": 94.95,
+      "skill": "军8→军9",
+      "secondary": [
+        "先锋"
+      ]
+    },
+    {
+      "name": "周亚夫",
+      "before": [
+        78,
+        96,
+        90,
+        92
+      ],
+      "after": [
+        78,
+        96,
+        93,
+        94
+      ],
+      "oldRoleScore": 93.4,
+      "newRoleScore": 94.25,
+      "skill": "军7→军8",
+      "secondary": [
+        "守城"
+      ]
+    },
+    {
+      "name": "蒙恬",
+      "before": [
+        78,
+        96,
+        88,
+        92
+      ],
+      "after": [
+        78,
+        96,
+        91,
+        94
+      ],
+      "oldRoleScore": 92.9,
+      "newRoleScore": 93.75,
+      "skill": "军7→军7",
+      "secondary": [
+        "守城"
+      ]
+    },
+    {
+      "name": "王坚",
+      "before": [
+        76,
+        93,
+        87,
+        97
+      ],
+      "after": [
+        76,
+        94,
+        90,
+        98
+      ],
+      "oldRoleScore": 89.5,
+      "newRoleScore": 90.6,
+      "skill": "军7→军8",
+      "secondary": [
+        "主帅"
+      ]
+    },
+    {
+      "name": "余玠",
+      "before": [
+        85,
+        94,
+        92,
+        95
+      ],
+      "after": [
+        85,
+        95,
+        94,
+        97
+      ],
+      "oldRoleScore": 92.1,
+      "newRoleScore": 93.25,
+      "skill": "军7→军8",
+      "secondary": [
+        "主帅"
+      ]
+    },
+    {
+      "name": "石守信",
+      "before": [
+        73,
+        93,
+        85,
+        91
+      ],
+      "after": [
+        73,
+        94,
+        88,
+        93
+      ],
+      "oldRoleScore": 87.4,
+      "newRoleScore": 88.7,
+      "skill": "军6→军7",
+      "secondary": [
+        "主帅"
+      ]
+    },
+    {
+      "name": "姜维",
+      "before": [
+        75,
+        94,
+        91,
+        86
+      ],
+      "after": [
+        75,
+        94,
+        94,
+        88
+      ],
+      "oldRoleScore": 91.9,
+      "newRoleScore": 92.75,
+      "skill": "军7→军7",
+      "secondary": [
+        "先锋"
+      ]
+    },
+    {
+      "name": "郑和",
+      "before": [
+        82,
+        88,
+        90,
+        94
+      ],
+      "after": [
+        82,
+        90,
+        92,
+        96
+      ],
+      "oldRoleScore": 88.5,
+      "newRoleScore": 90.4,
+      "skill": "终7→终8",
+      "secondary": [
+        "谋士",
+        "主帅"
+      ]
+    }
+  ]
+}
