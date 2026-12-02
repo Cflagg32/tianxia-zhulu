@@ -35,7 +35,7 @@ function detailsPanel(){let el=document.getElementById('inspector');if(!el)retur
 function confirmPick(){let n=selected;if(!available().includes(n))return;selected='';move(n)}
 
 function overallRating(n){return score(n,roles.indexOf(H[n].r))}
-function overallBadge(n){let value=overallRating(n).toFixed(1);return '<span class="overall-badge" title="综评按主位属性权重计算，不计技能与阵容羁绊" aria-label="综评 '+value+'，按主位属性权重计算"><small>综评</small><b>'+value+'</b></span>'}
+function overallBadge(n){let value=(Math.round((overallRating(n)+1e-9)*10)/10).toFixed(1);return '<span class="overall-badge" title="综评按主位属性权重计算，不计技能与阵容羁绊" aria-label="综评 '+value+'，按主位属性权重计算"><small>综评</small><b>'+value+'</b></span>'}
 function rankForRole(list,i){return [...list].sort((a,b)=>score(b,i)-score(a,i)||a.localeCompare(b,'zh-Hans'))}
 function abilityInfo(n){let i=filter==='全部'?roles.reduce((best,_,j)=>score(n,j)>score(n,best)?j:best,0):roles.indexOf(filter);return {i,value:score(n,i)}}
 function setPositionFilter(r){if(r!=='全部'&&!roles.includes(r))return;filter=r;sortBy='能力值';let sorter=document.querySelector('[aria-label="排序方式"]');if(sorter)sorter.value=sortBy;pool()}
