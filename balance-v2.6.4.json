@@ -1,0 +1,516 @@
+{
+  "method": "17 fixed rosters, unique shared-pool opponents, forced lords, same V2.6.4 code: normal ruler base vs omitted ruler base; each switch auto-forms independently; average all 7 theme environments × 3 regular contest pairs. Uniform independent tactics and 7 uniform public events, enumerate round win/loss paths and comeback bonuses. This is not actual AI/player win rate or global balance.",
+  "rows": [
+    {
+      "name": "刘备三先锋",
+      "roster": [
+        "刘备",
+        "关羽",
+        "张飞",
+        "赵云",
+        "诸葛亮",
+        "法正",
+        "刘禅",
+        "阴丽华"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 37.39,
+      "after": 40.77,
+      "change": 3.38,
+      "service": 6,
+      "minScenarioChange": 2.52,
+      "maxScenarioChange": 3.66
+    },
+    {
+      "name": "江东四督",
+      "roster": [
+        "孙权",
+        "周瑜",
+        "鲁肃",
+        "吕蒙",
+        "陆逊",
+        "陆抗",
+        "张良",
+        "孙策"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操"
+      ],
+      "referenceLord": "李世民",
+      "before": 41.76,
+      "after": 44.59,
+      "change": 2.83,
+      "service": 6,
+      "minScenarioChange": 2.35,
+      "maxScenarioChange": 3.55
+    },
+    {
+      "name": "武后文臣",
+      "roster": [
+        "武则天",
+        "房玄龄",
+        "魏征",
+        "杜如晦",
+        "张良",
+        "郭嘉",
+        "李靖",
+        "孝庄"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "霍去病",
+        "郭子仪",
+        "曹操",
+        "阴丽华"
+      ],
+      "referenceLord": "李世民",
+      "before": 42.01,
+      "after": 49.11,
+      "change": 7.1,
+      "service": 0,
+      "minScenarioChange": 1.74,
+      "maxScenarioChange": 11.93
+    },
+    {
+      "name": "曹魏近卫",
+      "roster": [
+        "曹操",
+        "典韦",
+        "许褚",
+        "荀彧",
+        "郭嘉",
+        "张辽",
+        "满宠",
+        "曹丕"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 36.21,
+      "after": 35.46,
+      "change": -0.76,
+      "service": 5,
+      "minScenarioChange": -1.44,
+      "maxScenarioChange": -0.29
+    },
+    {
+      "name": "曹魏良将",
+      "roster": [
+        "曹操",
+        "于禁",
+        "乐进",
+        "徐晃",
+        "张郃",
+        "张辽",
+        "荀彧",
+        "曹丕"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 20.75,
+      "after": 19.35,
+      "change": -1.4,
+      "service": 5,
+      "minScenarioChange": -1.88,
+      "maxScenarioChange": -1.22
+    },
+    {
+      "name": "宋初协作",
+      "roster": [
+        "赵匡胤",
+        "赵普",
+        "石守信",
+        "刘娥",
+        "韩琦",
+        "王坚",
+        "余玠",
+        "韩世忠"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 20.48,
+      "after": 20,
+      "change": -0.47,
+      "service": 4,
+      "minScenarioChange": -1.12,
+      "maxScenarioChange": 0.51
+    },
+    {
+      "name": "澶渊协作",
+      "roster": [
+        "宋真宗",
+        "寇准",
+        "刘娥",
+        "石守信",
+        "韩琦",
+        "王坚",
+        "余玠",
+        "韩世忠"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 14.67,
+      "after": 19.49,
+      "change": 4.82,
+      "service": 6,
+      "minScenarioChange": 3.15,
+      "maxScenarioChange": 6.45
+    },
+    {
+      "name": "肃宗中兴",
+      "roster": [
+        "唐肃宗",
+        "郭子仪",
+        "李光弼",
+        "魏征",
+        "房玄龄",
+        "长孙皇后",
+        "李弘",
+        "薛仁贵"
+      ],
+      "reference": [
+        "李世民",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "曹操",
+        "阴丽华"
+      ],
+      "referenceLord": "李世民",
+      "before": 32.01,
+      "after": 46.83,
+      "change": 14.82,
+      "service": 6,
+      "minScenarioChange": 9.26,
+      "maxScenarioChange": 22.2
+    },
+    {
+      "name": "文帝持重",
+      "roster": [
+        "汉文帝",
+        "窦太后",
+        "周亚夫",
+        "萧何",
+        "张良",
+        "刘启",
+        "蒙恬",
+        "于禁"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操"
+      ],
+      "referenceLord": "李世民",
+      "before": 33.85,
+      "after": 36.57,
+      "change": 2.72,
+      "service": 4,
+      "minScenarioChange": 1.93,
+      "maxScenarioChange": 3.89
+    },
+    {
+      "name": "宣帝霍光",
+      "roster": [
+        "汉宣帝",
+        "霍光",
+        "窦太后",
+        "周亚夫",
+        "张良",
+        "刘启",
+        "蒙恬",
+        "于禁"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操"
+      ],
+      "referenceLord": "李世民",
+      "before": 17.15,
+      "after": 18.28,
+      "change": 1.13,
+      "service": 2,
+      "minScenarioChange": 0.73,
+      "maxScenarioChange": 1.6
+    },
+    {
+      "name": "秦国君臣",
+      "roster": [
+        "秦始皇",
+        "李斯",
+        "王翦",
+        "蒙恬",
+        "商鞅",
+        "宣太后",
+        "扶苏",
+        "司马错"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 42.33,
+      "after": 43.95,
+      "change": 1.61,
+      "service": 5,
+      "minScenarioChange": 1.16,
+      "maxScenarioChange": 1.88
+    },
+    {
+      "name": "蜀汉协作",
+      "roster": [
+        "刘备",
+        "诸葛亮",
+        "庞统",
+        "法正",
+        "关羽",
+        "张飞",
+        "赵云",
+        "刘禅"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 31.4,
+      "after": 40.06,
+      "change": 8.65,
+      "service": 6,
+      "minScenarioChange": -0.43,
+      "maxScenarioChange": 31.56
+    },
+    {
+      "name": "东汉开国",
+      "roster": [
+        "刘秀",
+        "邓禹",
+        "马援",
+        "耿弇",
+        "阴丽华",
+        "张良",
+        "霍光",
+        "刘启"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操"
+      ],
+      "referenceLord": "李世民",
+      "before": 56.92,
+      "after": 55.87,
+      "change": -1.05,
+      "service": 3,
+      "minScenarioChange": -1.73,
+      "maxScenarioChange": -0.65
+    },
+    {
+      "name": "洪武开国",
+      "roster": [
+        "朱元璋",
+        "徐达",
+        "常遇春",
+        "刘伯温",
+        "马皇后",
+        "朱标",
+        "韩琦",
+        "余玠"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操"
+      ],
+      "referenceLord": "李世民",
+      "before": 64.81,
+      "after": 66.79,
+      "change": 1.98,
+      "service": 5,
+      "minScenarioChange": 1.43,
+      "maxScenarioChange": 2.54
+    },
+    {
+      "name": "永乐远航",
+      "roster": [
+        "朱棣",
+        "姚广孝",
+        "郑和",
+        "朱高炽",
+        "徐达",
+        "于谦",
+        "戚继光",
+        "马皇后"
+      ],
+      "reference": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "李靖",
+        "霍去病",
+        "郭子仪"
+      ],
+      "referenceLord": "李世民",
+      "before": 49.19,
+      "after": 51,
+      "change": 1.8,
+      "service": 5,
+      "minScenarioChange": 1.18,
+      "maxScenarioChange": 2.59
+    },
+    {
+      "name": "跨代陈庆之",
+      "roster": [
+        "李世民",
+        "长孙皇后",
+        "朱标",
+        "管仲",
+        "张良",
+        "陈庆之",
+        "乐进",
+        "王坚"
+      ],
+      "reference": [
+        "李靖",
+        "霍去病",
+        "郭子仪",
+        "曹操",
+        "阴丽华",
+        "扶苏",
+        "商鞅",
+        "郭嘉"
+      ],
+      "referenceLord": "曹操",
+      "before": 54.8,
+      "after": 51.88,
+      "change": -2.92,
+      "service": 1,
+      "minScenarioChange": -3.27,
+      "maxScenarioChange": -2.62
+    },
+    {
+      "name": "强势贞观",
+      "roster": [
+        "李世民",
+        "长孙皇后",
+        "房玄龄",
+        "魏征",
+        "李靖",
+        "李勣",
+        "苏定方",
+        "李弘"
+      ],
+      "reference": [
+        "朱标",
+        "管仲",
+        "张良",
+        "霍去病",
+        "郭子仪",
+        "曹操",
+        "阴丽华",
+        "扶苏"
+      ],
+      "referenceLord": "曹操",
+      "before": 61.5,
+      "after": 57.79,
+      "change": -3.72,
+      "service": 3,
+      "minScenarioChange": -5.07,
+      "maxScenarioChange": -2.27
+    }
+  ],
+  "changes": []
+}
